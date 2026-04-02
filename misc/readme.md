@@ -1,4 +1,4 @@
-# STEP Protocol – Miscellaneous Notes
+# TSEP Protocol – Miscellaneous Notes
 
 ## Overview
 
