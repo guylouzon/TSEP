@@ -2,6 +2,8 @@
 
 **TSEP** is a backward-compatible extension to SMTP that enables end-to-end encrypted email with graduated security levels. By decoupling identity and key management from email infrastructure, TSEP delegates authentication to third-party identity providers (banks, enterprise systems, or authentication apps).
 
+[Tiered Security Email Protocol (TSEP), GitHub](https://github.com/guylouzon/TSEP/blob/main/document/tsep1.01.pdf)
+
 [Tiered Security Email Protocol (TSEP), Zenodo.org](https://zenodo.org/records/18721936)
 
 ## 🚀 Key Innovations
